@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="lib2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/QuanLyKhoHangMayTinh-main/QuanLyKhoHangMayTinh-main/lib/lookandfeel.jar!/" />
+      <root url="jar://$PROJECT_DIR$/QuanLyKhoHangMayTinh-main/QuanLyKhoHangMayTinh-main/lib/javax.mail.jar!/" />
+      <root url="jar://$PROJECT_DIR$/QuanLyKhoHangMayTinh-main/QuanLyKhoHangMayTinh-main/lib/jxl-2.6.jar!/" />
+      <root url="jar://$PROJECT_DIR$/QuanLyKhoHangMayTinh-main/QuanLyKhoHangMayTinh-main/lib/itextpdf-5.5.12.jar!/" />
+      <root url="jar://$PROJECT_DIR$/QuanLyKhoHangMayTinh-main/QuanLyKhoHangMayTinh-main/lib/jcalendar-1.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/QuanLyKhoHangMayTinh-main/QuanLyKhoHangMayTinh-main/lib/mysql-connector-java-8.0.30.jar!/" />
+      <root url="jar://$PROJECT_DIR$/QuanLyKhoHangMayTinh-main/QuanLyKhoHangMayTinh-main/lib/protobuf-java-3.19.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/QuanLyKhoHangMayTinh-main/QuanLyKhoHangMayTinh-main/lib/javax.activation-1.2.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
